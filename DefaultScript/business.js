@@ -19,7 +19,7 @@ ownerSum.forEach(owner=>{
         owner.classList.toggle('active');
         logOutBtn.forEach(log=>{
             log.addEventListener('click', ()=>{
-                window.location.replace('../Auth/bussiness-sign-in.html')
+                window.location.replace('../index.html')
             })
         })
     })

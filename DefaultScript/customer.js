@@ -1041,7 +1041,7 @@ heart.forEach(h=>{
 const logOutBtn = document.querySelectorAll('.user-log-out-btn');
 logOutBtn.forEach((btn)=>{
     btn.addEventListener('click', ()=>{
-        window.location.replace('/Auth/user-sign-in.html')
+        window.location.replace('/index.html')
     })
 })
 

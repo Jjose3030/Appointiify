@@ -295,7 +295,7 @@ nav ul li a:hover {
 
 
 .top-rev-item {
-    box-shadow: 0px 0px 4px var(--dark);
+    box-shadow: 0px 0px 1px var(--dark);
     overflow: hidden;
     border-radius: 15px;
     display: flex;

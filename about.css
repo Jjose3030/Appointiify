@@ -180,7 +180,7 @@ nav ul li a:hover {
     justify-content: center;
 }
 .abt-header > p {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
 }
 .abt-item, .mis-item, .vis-item {
     margin-top: 30px;
@@ -198,7 +198,7 @@ nav ul li a:hover {
 }
 .abt-img, .vis-img, .mis-img {
     width: 400px;
-    aspect-ratio: 16 / 11;
+    aspect-ratio: 16 / 13;
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -217,7 +217,7 @@ nav ul li a:hover {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    font-size: 1.3rem;
+    font-size: 1.2rem;
 }
 
 footer {
